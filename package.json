@@ -19,8 +19,8 @@
     "web3modal": "^1.9.7"
   },
   "scripts": {
-    "start": "react-app-rewired start",
-    "build": "react-app-rewired build",
+    "start": "node init && react-app-rewired start",
+    "build": "node init && react-app-rewired build",
     "test": "react-app-rewired test",
     "eject": "react-scripts eject"
   },
